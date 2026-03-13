@@ -3,7 +3,7 @@
 <cite>
 **本文引用的文件**
 - [packages/vue/src/card/Card.vue](file://packages/vue/src/card/Card.vue)
-- [packages/vue/src/card/Card.d.ts](file://packages/vue/src/card/Card.d.ts)
+- [packages/vue/src/card/types.ts](file://packages/vue/src/card/types.ts)
 - [packages/vue/src/card/style.css](file://packages/vue/src/card/style.css)
 - [packages/vue/src/card/index.ts](file://packages/vue/src/card/index.ts)
 - [packages/vue/src/index.js](file://packages/vue/src/index.js)
@@ -28,7 +28,7 @@
 ## 项目结构
 Card 组件位于 packages/vue/src/card 目录下，核心文件包括：
 - 组件实现：Card.vue
-- 类型定义：Card.d.ts
+- 类型定义：types.ts
 - 样式文件：style.css
 - 包导出入口：index.ts
 - 包级索引导出：index.js
@@ -43,7 +43,7 @@ end
 subgraph "Card 组件"
 CIndex["index.ts"]
 CVue["Card.vue"]
-CDts["Card.d.ts"]
+CDts["types.ts"]
 CCss["style.css"]
 CIdxJs["index.js"]
 end
@@ -57,14 +57,14 @@ CIdxJs --> CIndex
 图表来源
 - [packages/vue/src/card/index.ts](file://packages/vue/src/card/index.ts#L1-L3)
 - [packages/vue/src/card/Card.vue](file://packages/vue/src/card/Card.vue#L1-L8)
-- [packages/vue/src/card/Card.d.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
+- [packages/vue/src/card/types.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
 - [packages/vue/src/card/style.css](file://packages/vue/src/card/style.css#L1-L4)
 - [packages/vue/src/index.js](file://packages/vue/src/index.js#L1-L3)
 - [packages/vue/package.json](file://packages/vue/package.json#L1-L42)
 
 章节来源
 - [packages/vue/src/card/Card.vue](file://packages/vue/src/card/Card.vue#L1-L8)
-- [packages/vue/src/card/Card.d.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
+- [packages/vue/src/card/types.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
 - [packages/vue/src/card/style.css](file://packages/vue/src/card/style.css#L1-L4)
 - [packages/vue/src/card/index.ts](file://packages/vue/src/card/index.ts#L1-L3)
 - [packages/vue/src/index.js](file://packages/vue/src/index.js#L1-L3)
@@ -85,7 +85,7 @@ CIdxJs --> CIndex
 
 章节来源
 - [packages/vue/src/card/Card.vue](file://packages/vue/src/card/Card.vue#L1-L8)
-- [packages/vue/src/card/Card.d.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
+- [packages/vue/src/card/types.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
 - [packages/vue/src/card/style.css](file://packages/vue/src/card/style.css#L1-L4)
 - [packages/vue/src/card/index.ts](file://packages/vue/src/card/index.ts#L1-L3)
 
@@ -128,7 +128,7 @@ Comp-->>Dev : 渲染容器元素
   - 在逻辑层通过 defineProps 接收并校验类型
 
 章节来源
-- [packages/vue/src/card/Card.d.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
+- [packages/vue/src/card/types.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
 
 ### 事件系统
 - 当前状态
@@ -188,7 +188,7 @@ Comp-->>Dev : 渲染容器元素
   - 提供组件实例类型（如 CardInstance），便于 ref 调用
 
 章节来源
-- [packages/vue/src/card/Card.d.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
+- [packages/vue/src/card/types.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
 
 ### 样式定制与主题支持
 - 现状
@@ -274,7 +274,7 @@ Pkg --> CIdxJs["index.js"]
 ## 故障排查指南
 - 常见问题
   - 样式未生效：确认 style.css 是否正确引入且路径正确
-  - 类型错误：检查 Card.d.ts 中的接口与实际使用是否一致
+  - 类型错误：检查 types.ts 中的接口与实际使用是否一致
   - 导出失败：确认 index.js 与 card/index.ts 的导出路径与命名
 
 - 排查步骤
@@ -285,7 +285,7 @@ Pkg --> CIdxJs["index.js"]
 章节来源
 - [packages/vue/src/index.js](file://packages/vue/src/index.js#L1-L3)
 - [packages/vue/src/card/index.ts](file://packages/vue/src/card/index.ts#L1-L3)
-- [packages/vue/src/card/Card.d.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
+- [packages/vue/src/card/types.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
 - [packages/vue/src/card/style.css](file://packages/vue/src/card/style.css#L1-L4)
 
 ## 结论
@@ -294,7 +294,7 @@ Pkg --> CIdxJs["index.js"]
 ## 附录
 - 示例路径参考（用于实现扩展时定位）
   - 组件实现：[packages/vue/src/card/Card.vue](file://packages/vue/src/card/Card.vue#L1-L8)
-  - 类型定义：[packages/vue/src/card/Card.d.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
+  - 类型定义：[packages/vue/src/card/types.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
   - 样式文件：[packages/vue/src/card/style.css](file://packages/vue/src/card/style.css#L1-L4)
   - 包导出入口：[packages/vue/src/card/index.ts](file://packages/vue/src/card/index.ts#L1-L3)
   - 包索引导出：[packages/vue/src/index.js](file://packages/vue/src/index.js#L1-L3)

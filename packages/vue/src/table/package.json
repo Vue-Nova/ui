@@ -1,7 +1,7 @@
 {
   "main": "./Table.vue",
   "module": "./Table.vue",
-  "types": "./Table.d.ts",
+  "types": "./types.ts",
   "browser": {
     "./sfc": "./Table.vue"
   },

@@ -1,3 +1,3 @@
 export { default as Table } from './Table.vue';
 
-// export type { TableProps } from './Table.d.ts';
+// export type { TableProps } from './types.ts';

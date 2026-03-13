@@ -61,7 +61,7 @@ function copyComponentFiles(outDir: string) {
       packageJsonObj.module = './index.mjs';
       // 修改 types 字段指向 index.d.ts
       if (packageJsonObj.types) {
-        packageJsonObj.types = './index.d.ts';
+        packageJsonObj.types = './types.ts';
       }
 
       // 写入修改后的 package.json 到目标目录
@@ -92,16 +92,16 @@ function copyComponentFiles(outDir: string) {
     }
 
     // 复制并重命名 .d.ts 文件
-    const dtsFiles = glob.sync('*.d.ts', {
+    const dtsFiles = glob.sync('types.ts', {
       cwd: srcComponentDir,
       absolute: true,
     });
     for (const dtsFile of dtsFiles) {
       const dtsFileName = path.basename(dtsFile);
-      // 检查是否为 [Component].d.ts 格式（如 Table.d.ts, Card.d.ts）
+      // 检查是否为 [Component].d.ts 格式（如 types.ts, types.ts）
       if (/^[A-Z][a-zA-Z]*\.d\.ts$/.test(dtsFileName)) {
         // 将 [Component].d.ts 重命名为 index.d.ts
-        const destIndexPath = resolve(destComponentDir, 'index.d.ts');
+        const destIndexPath = resolve(destComponentDir, 'types.ts');
         fs.copyFileSync(dtsFile, destIndexPath);
       } else {
         // 其他 .d.ts 文件直接复制

@@ -3,7 +3,7 @@
 <cite>
 **本文引用的文件**
 - [Table.vue](file://packages/vue/src/table/Table.vue)
-- [Table.d.ts](file://packages/vue/src/table/Table.d.ts)
+- [types.ts](file://packages/vue/src/table/types.ts)
 - [index.ts](file://packages/vue/src/table/index.ts)
 - [package.json](file://packages/vue/src/table/package.json)
 - [style.css](file://packages/vue/src/table/style.css)
@@ -29,7 +29,7 @@
 ## 项目结构
 Table 组件位于 packages/vue/src/table 目录下，采用标准的单文件组件组织方式：
 - Table.vue：组件模板与脚本占位
-- Table.d.ts：组件类型定义（当前仅包含一个字符串属性）
+- types.ts：组件类型定义（当前仅包含一个字符串属性）
 - index.ts：组件导出入口
 - package.json：组件打包与导出配置
 - style.css：组件基础样式
@@ -38,7 +38,7 @@ Table 组件位于 packages/vue/src/table 目录下，采用标准的单文件�
 graph TB
 subgraph "packages/vue/src/table"
 A["Table.vue"]
-B["Table.d.ts"]
+B["types.ts"]
 C["index.ts"]
 D["package.json"]
 E["style.css"]
@@ -56,7 +56,7 @@ F --> |"自动发现组件入口"| C
 
 **图表来源**
 - [Table.vue](file://packages/vue/src/table/Table.vue#L1-L8)
-- [Table.d.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
+- [types.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
 - [index.ts](file://packages/vue/src/table/index.ts#L1-L4)
 - [package.json](file://packages/vue/src/table/package.json#L1-L12)
 - [style.css](file://packages/vue/src/table/style.css#L1-L4)
@@ -64,7 +64,7 @@ F --> |"自动发现组件入口"| C
 
 **章节来源**
 - [Table.vue](file://packages/vue/src/table/Table.vue#L1-L8)
-- [Table.d.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
+- [types.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
 - [index.ts](file://packages/vue/src/table/index.ts#L1-L4)
 - [package.json](file://packages/vue/src/table/package.json#L1-L12)
 - [style.css](file://packages/vue/src/table/style.css#L1-L4)
@@ -74,13 +74,13 @@ F --> |"自动发现组件入口"| C
 - 组件名称：Table
 - 当前实现状态：基础骨架（模板占位、样式占位、类型占位）
 - 导出形式：通过 index.ts 默认导出
-- 类型定义：位于 Table.d.ts 的 TableProps 接口
+- 类型定义：位于 types.ts 的 TableProps 接口
 
 注意：当前 Table 组件未实现任何数据绑定、列定义、排序、筛选、事件或插槽功能。以下内容为基于现有文件的现状说明与未来扩展建议。
 
 **章节来源**
 - [Table.vue](file://packages/vue/src/table/Table.vue#L1-L8)
-- [Table.d.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
+- [types.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
 - [index.ts](file://packages/vue/src/table/index.ts#L1-L4)
 
 ## 架构总览
@@ -92,7 +92,7 @@ Root["项目根目录"] --> Pkg["packages/vue"]
 Pkg --> Src["src/"]
 Src --> Comp["table/"]
 Comp --> Vue["Table.vue"]
-Comp --> Types["Table.d.ts"]
+Comp --> Types["types.ts"]
 Comp --> Export["index.ts"]
 Comp --> PkgJson["package.json"]
 Comp --> Css["style.css"]
@@ -129,7 +129,7 @@ Export --> Dist["构建产物导出"]
 提示：以上为面向未来的扩展建议，当前仓库中尚未实现这些能力。
 
 **章节来源**
-- [Table.d.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
+- [types.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
 
 ### 模板与样式
 - 模板：包含一个带 class="table" 的容器元素
@@ -238,7 +238,7 @@ Dist --> Apps["业务应用"]
 **章节来源**
 - [Table.vue](file://packages/vue/src/table/Table.vue#L3-L5)
 - [style.css](file://packages/vue/src/table/style.css#L1-L4)
-- [Table.d.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
+- [types.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
 - [vite.config.ts](file://packages/vue/vite.config.ts#L16-L39)
 
 ## 结论

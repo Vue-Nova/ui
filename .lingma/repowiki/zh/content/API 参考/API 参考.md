@@ -4,11 +4,11 @@
 **本文引用的文件**
 - [packages/vue/src/index.js](file://packages/vue/src/index.js)
 - [packages/vue/src/card/Card.vue](file://packages/vue/src/card/Card.vue)
-- [packages/vue/src/card/Card.d.ts](file://packages/vue/src/card/Card.d.ts)
+- [packages/vue/src/card/types.ts](file://packages/vue/src/card/types.ts)
 - [packages/vue/src/card/index.ts](file://packages/vue/src/card/index.ts)
 - [packages/vue/src/card/style.css](file://packages/vue/src/card/style.css)
 - [packages/vue/src/table/Table.vue](file://packages/vue/src/table/Table.vue)
-- [packages/vue/src/table/Table.d.ts](file://packages/vue/src/table/Table.d.ts)
+- [packages/vue/src/table/types.ts](file://packages/vue/src/table/types.ts)
 - [packages/vue/src/table/index.ts](file://packages/vue/src/table/index.ts)
 - [packages/vue/src/table/style.css](file://packages/vue/src/table/style.css)
 - [packages/vue/vite.config.ts](file://packages/vue/vite.config.ts)
@@ -156,7 +156,7 @@ Dist-->>Dev : 提供模块化导入
 - 使用示例（路径参考）
   - 在应用中引入 Card 并传入 name 字段。
   - 示例路径：[packages/vue/src/card/Card.vue](file://packages/vue/src/card/Card.vue#L1-L8)
-  - 类型接口路径：[packages/vue/src/card/Card.d.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
+  - 类型接口路径：[packages/vue/src/card/types.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
 
 - 最佳实践
   - 保持 props 的最小必要集合，避免过度耦合。
@@ -165,7 +165,7 @@ Dist-->>Dev : 提供模块化导入
 
 章节来源
 - [packages/vue/src/card/Card.vue](file://packages/vue/src/card/Card.vue#L1-L8)
-- [packages/vue/src/card/Card.d.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
+- [packages/vue/src/card/types.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
 - [packages/vue/src/card/index.ts](file://packages/vue/src/card/index.ts#L1-L3)
 - [packages/vue/src/card/style.css](file://packages/vue/src/card/style.css#L1-L4)
 
@@ -208,7 +208,7 @@ Dist-->>Dev : 提供模块化导入
 - 使用示例（路径参考）
   - 在应用中引入 Table 并传入 name 字段。
   - 示例路径：[packages/vue/src/table/Table.vue](file://packages/vue/src/table/Table.vue#L1-L8)
-  - 类型接口路径：[packages/vue/src/table/Table.d.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
+  - 类型接口路径：[packages/vue/src/table/types.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
 
 - 最佳实践
   - 保持 props 的最小必要集合，避免过度耦合。
@@ -217,7 +217,7 @@ Dist-->>Dev : 提供模块化导入
 
 章节来源
 - [packages/vue/src/table/Table.vue](file://packages/vue/src/table/Table.vue#L1-L8)
-- [packages/vue/src/table/Table.d.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
+- [packages/vue/src/table/types.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
 - [packages/vue/src/table/index.ts](file://packages/vue/src/table/index.ts#L1-L4)
 - [packages/vue/src/table/style.css](file://packages/vue/src/table/style.css#L1-L4)
 
@@ -276,7 +276,7 @@ P --> VT
 ## 故障排查指南
 - 类型错误
   - 若出现 props 缺失或类型不匹配，检查类型声明文件与调用处是否一致。
-  - 参考路径：[packages/vue/src/card/Card.d.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)、[packages/vue/src/table/Table.d.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
+  - 参考路径：[packages/vue/src/card/types.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)、[packages/vue/src/table/types.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
 - 构建失败
   - 确认 Vite 配置与组件入口是否存在，构建脚本是否正确执行。
   - 参考路径：[packages/vue/vite.config.ts](file://packages/vue/vite.config.ts#L1-L47)、[packages/vue/package.json](file://packages/vue/package.json#L7-L12)
@@ -285,8 +285,8 @@ P --> VT
   - 参考路径：[docs/package.json](file://docs/package.json#L7-L12)
 
 章节来源
-- [packages/vue/src/card/Card.d.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
-- [packages/vue/src/table/Table.d.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
+- [packages/vue/src/card/types.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
+- [packages/vue/src/table/types.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
 - [packages/vue/vite.config.ts](file://packages/vue/vite.config.ts#L1-L47)
 - [packages/vue/package.json](file://packages/vue/package.json#L1-L40)
 - [docs/package.json](file://docs/package.json#L1-L25)
@@ -300,16 +300,16 @@ P --> VT
 - Card
   - 导出入口：[packages/vue/src/card/index.ts](file://packages/vue/src/card/index.ts#L1-L3)
   - 组件文件：[packages/vue/src/card/Card.vue](file://packages/vue/src/card/Card.vue#L1-L8)
-  - 类型声明：[packages/vue/src/card/Card.d.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
+  - 类型声明：[packages/vue/src/card/types.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
 - Table
   - 导出入口：[packages/vue/src/table/index.ts](file://packages/vue/src/table/index.ts#L1-L4)
   - 组件文件：[packages/vue/src/table/Table.vue](file://packages/vue/src/table/Table.vue#L1-L8)
-  - 类型声明：[packages/vue/src/table/Table.d.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
+  - 类型声明：[packages/vue/src/table/types.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
 
 章节来源
 - [packages/vue/src/card/index.ts](file://packages/vue/src/card/index.ts#L1-L3)
 - [packages/vue/src/card/Card.vue](file://packages/vue/src/card/Card.vue#L1-L8)
-- [packages/vue/src/card/Card.d.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
+- [packages/vue/src/card/types.ts](file://packages/vue/src/card/Card.d.ts#L1-L4)
 - [packages/vue/src/table/index.ts](file://packages/vue/src/table/index.ts#L1-L4)
 - [packages/vue/src/table/Table.vue](file://packages/vue/src/table/Table.vue#L1-L8)
-- [packages/vue/src/table/Table.d.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
+- [packages/vue/src/table/types.ts](file://packages/vue/src/table/Table.d.ts#L1-L4)
